@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "destination": "https://my-free-vpn.mahdihamidiamin.workers.dev/:path*"
+    }
+  ]
+}
